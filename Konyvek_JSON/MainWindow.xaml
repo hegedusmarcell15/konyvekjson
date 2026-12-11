@@ -12,7 +12,7 @@
             <ColumnDefinition Width="*" />
         </Grid.ColumnDefinitions>
 
-        <DataGrid x:Name="dataGrid1" Grid.Column="1" Margin="10" AutoGenerateColumns="False" IsReadOnly="True" CanUserAddRows="False">
+        <DataGrid x:Name="dataGrid1" Grid.Column="1" Margin="10" AutoGenerateColumns="False" IsReadOnly="True" CanUserAddRows="False" SelectionChanged="Kiválasztás">
             <DataGrid.Columns>
                 <DataGridTextColumn Header="Cím" Binding="{Binding cim}"/>
                 <DataGridTextColumn Header="Szerzők" Binding="{Binding szerzok, Converter={StaticResource lista}}"/>
