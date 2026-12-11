@@ -79,8 +79,13 @@ namespace Konyvek_JSON
             Mentés();
         }
 
+<<<<<<< HEAD
         // A mezők tartalmát beírja a könyvbe. Hibás szám esetén nem módosít semmit.
         private bool Kitolt(Konyv konyv)
+=======
+
+        private void Kitolt(Konyv konyv)
+>>>>>>> 938d1ee (The programe is ready)
         {
             if (string.IsNullOrWhiteSpace(cim.Text)
                 || !int.TryParse(kiadasEv.Text, out int ev)
