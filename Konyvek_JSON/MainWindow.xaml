@@ -43,6 +43,7 @@
                 <TextBox x:Name="ar" FontSize="16" Margin="10,2"/>
                 <CheckBox x:Name="elkeszult" Content="Elkészült" FontSize="16" Margin="10"/>
                 <Button x:Name="hozzaadButton" Content="Hozzáadás" FontSize="16" Margin="10" Click="Hozzáad"/>
+                <Button x:Name="modositasButton" Content="Módosítás" FontSize="16" Margin="10" Click="Modositas"/>
                 <Button x:Name="torlesButton" Content="Törlés" FontSize="16" Margin="10" Click="Törlés"/>
             </StackPanel>
         </ScrollViewer>

@@ -69,6 +69,16 @@ namespace Konyvek_JSON
             }
         }
 
+        private void Modositas(object sender, RoutedEventArgs e)
+        {
+            if (dataGrid1.SelectedItem is not Konyv kijelolt || !Kitolt(kijelolt))
+            {
+                return;
+            }
+            dataGrid1.Items.Refresh();
+            Mentés();
+        }
+
         // A mezők tartalmát beírja a könyvbe. Hibás szám esetén nem módosít semmit.
         private bool Kitolt(Konyv konyv)
         {
